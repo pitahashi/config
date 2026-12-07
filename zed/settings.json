@@ -1,0 +1,115 @@
+{
+  "agent_buffer_font_size": 15.0,
+  "markdown_preview": {
+    "open_markdown_files_in_preview": false,
+    "font_size": 15.0
+  },
+  "agent_servers": {
+    "claude-acp": {
+      "default_config_options": {
+        "effort": "medium"
+      },
+      "type": "registry"
+    }
+  },
+  "edit_predictions": {
+    "allow_data_collection": "no",
+    "mode": "subtle"
+  },
+  "show_edit_predictions": false,
+  "debugger": {
+    "dock": "bottom"
+  },
+  "ui_font_weight": 450.0,
+  "ui_font_size": 16.0,
+  "cli_default_open_behavior": "existing_window",
+  "soft_wrap": "editor_width",
+  "languages": {
+    "JSON": {
+      "indent_guides": {
+        "line_width": 1,
+      },
+      "preferred_line_length": 80,
+      "soft_wrap": "editor_width",
+    },
+  },
+  "relative_line_numbers":"enabled",
+  "semantic_tokens": "off",
+  "terminal": {
+    "font_family": "Source Han Code JP",
+    "font_size": 15.0,
+    "toolbar": {
+      "breadcrumbs": false,
+    },
+  },
+  "icon_theme": {
+    "mode": "dark",
+    "light": "Material Icon Theme",
+    "dark": "Material Icon Theme"
+  },
+  "project_panel": {
+    "dock": "left",
+  },
+  "outline_panel": {
+    "dock": "left",
+  },
+  "collaboration_panel": {
+    "dock": "left",
+  },
+  "git_panel": {
+    "dock": "left",
+  },
+  "auto_update_extensions": {
+    "live-server": false,
+  },
+  "lsp": {
+    "tailwindcss-language-server": {
+      "settings": {
+        "classAttributes": ["class", "className", "ngClass", "styles"],
+      },
+    },
+  },
+  "colorize_brackets": true,
+  "disable_ai": false,
+  "agent": {
+    "threads_sidebar": {
+      "position": "right",
+      "auto_open": false
+    },
+    "dock": "right",
+    "expand_terminal_card": false,
+    "expand_edit_card": false,
+    "enable_feedback": false,
+    "favorite_models": [],
+    "notify_when_agent_waiting": "never",
+    "model_parameters": [],
+  },
+  "tabs": {
+    "file_icons": true,
+    "git_status": true,
+  },
+  "show_wrap_guides": true,
+  "agent_ui_font_size": 16.0,
+  "buffer_line_height": "comfortable",
+  "buffer_font_weight": 400.0,
+  "telemetry": {
+    "diagnostics": false,
+    "metrics": false,
+  },
+  "buffer_font_family": "Source Han Code JP",
+  "ui_font_family": "Source Han Code JP",
+  "on_last_window_closed": "quit_app",
+  "theme": {
+    "mode": "system",
+    "light": "One Light",
+    "dark": "VSCode Dark Modern"
+  },
+  "buffer_font_size": 14.0,
+  "buffer_font_features": {
+    "calt": false,
+    "liga": false,
+    "dlig": false
+  },
+  "enable_language_server": true,
+  "vim_mode": true,
+}
